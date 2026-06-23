@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <meta name="description" content="Portfolio of YourName — Full Stack Developer Intern at DecodeLabs" />
+      <title>Sarthak | Portfolio</title>
+
+      <!-- Google Fonts -->
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+      <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Roboto:wght@400;500&display=swap"
+            rel="stylesheet" />
+      <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+      <!-- ======= HEADER / NAV ======= -->
+      <header>
+            <nav class="navbar" aria-label="Main navigation">
+
+                  <div class="nav-logo">Sarthak Jadhav</div>
+
+                  <!-- Hamburger for mobile  -->
+                  <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false">
+                        &#9776;
+                  </button>
+
+                  <ul class="nav-links" id="nav-links" role="list">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                  </ul>
+
+                  <!-- Dark/light toggle -->
+                  <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+
+            </nav>
+      </header>
+
+      <!-- ======= MAIN CONTENT ======= -->
+      <main>
+
+            <!-- HERO SECTION -->
+            <section id="hero" class="hero" aria-label="Introduction">
+                  <div class="hero-content">
+                        <p class="hero-greeting">Hello, I'm</p>
+                        <h1>Sarthak <span class="highlight">Jadhav</span></h1>
+                        <p class="hero-tagline">
+                              Full Stack Developer Intern · Building responsive, accessible web experiences.
+                        </p>
+                        <div class="hero-buttons">
+                              <a href="#projects" class="btn">View My Work</a>
+                              <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                        </div>
+                  </div>
+            </section>
+
+            <!-- ABOUT SECTION -->
+            <section id="about" class="section" aria-labelledby="about-heading">
+                  <h2 id="about-heading">About Me</h2>
+                  <div class="about-content">
+                        <p>
+                              I'm a Full Stack Development intern at <strong>DecodeLabs</strong>, Batch 2026.
+                              I'm passionate about building clean, user-friendly interfaces and learning
+                              how the web really works from pixels to servers.
+                        </p>
+                        <p>
+                              This portfolio is Project 1 of my internship: a fully responsive website
+                              built using only HTML, CSS, and JavaScript no frameworks, just fundamentals.
+                        </p>
+                  </div>
+            </section>
+
+            <!-- SKILLS SECTION -->
+            <section id="skills" class="section" aria-labelledby="skills-heading">
+                  <h2 id="skills-heading">Skills</h2>
+                  <div class="skills-grid">
+
+                        <div class="skill-card">
+                              <div class="skill-icon" aria-hidden="true">🧱</div>
+                              <h3>HTML5</h3>
+                              <p>Semantic markup, accessibility, and SEO-friendly structure.</p>
+                        </div>
+
+                        <div class="skill-card">
+                              <div class="skill-icon" aria-hidden="true">🎨</div>
+                              <h3>CSS3</h3>
+                              <p>Flexbox, Grid, responsive design, and CSS variables.</p>
+                        </div>
+
+                        <div class="skill-card">
+                              <div class="skill-icon" aria-hidden="true">⚙️</div>
+                              <h3>JavaScript</h3>
+                              <p>DOM manipulation, events, and basic state management.</p>
+                        </div>
+
+                        <div class="skill-card">
+                              <div class="skill-icon" aria-hidden="true">📱</div>
+                              <h3>Java</h3>
+                              <p>OOP, collections, multithreading, and backend development with clean, scalable code.
+                              </p>
+                        </div>
+
+                        <div class="skill-card">
+                              <div class="skill-icon" aria-hidden="true">📱</div>
+                              <h3>PowerBI</h3>
+                              <p>Interactive dashboards, data visualization, DAX, and business intelligence reporting.
+                              </p>
+                        </div>
+
+                  </div>
+            </section>
+
+            <!-- PROJECTS SECTION -->
+            <section id="projects" class="section" aria-labelledby="projects-heading">
+                  <h2 id="projects-heading">Projects</h2>
+                  <div class="projects-grid">
+
+                        <article class="card">
+                              <div class="card-tag">Python · ML</div>
+                              <h3>Fake Review Detection</h3>
+                              <p>A machine learning project that detects fake vs real product reviews.</p>
+                              <div class="card-links">
+                                    <a href="Assets/fakevsreal.png" class="btn btn-outline"
+                                          aria-label="View Fake Review Detector">View</a>
+                                    <a href="https://github.com/sarthakz-47/Review-Moderation-System"
+                                          class="btn btn-ghost"
+                                          aria-label="GitHub repo for Fake Review Detector">GitHub</a>
+                              </div>
+                        </article>
+
+                        <article class="card">
+                              <div class="card-tag">Data Mining · PowerBI</div>
+                              <h3>Road Accidents & Safety Dashboard</h3>
+                              <p>This dashboard analyzes 4.5 lakh+ road accidents across India to help traffic
+                                    authorities make data-driven safety decisions.</p>
+                              <div class="card-links">
+                                    <a href="Assets/dashboard.png" class="btn btn-outline"
+                                          aria-label="View To-Do App">View</a>
+                                    <a href="https://github.com/sarthakz-47/india-road-accidents-powerbi"
+                                          class="btn btn-ghost" aria-label="GitHub repo for To-Do App">GitHub</a>
+                              </div>
+                        </article>
+
+                        <article class="card">
+                              <div class="card-tag">HTML · CSS · JS</div>
+                              <h3>Music Recommendation System </h3>
+                              <p>This project is a web application that uses facial recognition to analyze user emotions
+                                    and provide music recommendations based on their mood. </p>
+                              <div class="card-links">
+                                    <a href="Assets/music.png" class="btn btn-outline"
+                                          aria-label="View Portfolio Website">View</a>
+                                    <a href="https://github.com/sarthakz-47/Mood-Based-Music-Playlist-Generation-System"
+                                          class="btn btn-ghost"
+                                          aria-label="GitHub repo for Portfolio Website">GitHub</a>
+                              </div>
+                        </article>
+
+                  </div>
+            </section>
+
+            <!-- CONTACT SECTION -->
+            <section id="contact" class="section" aria-labelledby="contact-heading">
+                  <h2 id="contact-heading">Contact</h2>
+                  <p>I'm open to opportunities and collaborations. Reach out anytime!</p>
+                  <div class="contact-links">
+                        <a href="mailto:sarthakz.4100@gmail.com" class="btn" aria-label="Send me an email">✉️ Email
+                              Me</a>
+                        <a href="https://github.com/sarthakz-47" target="_blank" rel="noopener noreferrer"
+                              class="btn btn-outline" aria-label="Visit my GitHub profile">
+                              GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/sarthakzz/" target="_blank" rel="noopener noreferrer"
+                              class="btn btn-outline" aria-label="Visit my LinkedIn profile">
+                              LinkedIn
+                        </a>
+                  </div>
+            </section>
+
+      </main>
+
+      <!-- ======= FOOTER ======= -->
+      <footer>
+            <p>
+                  Designed &amp; built by <strong>Sarthak</strong> ·
+                  DecodeLabs Internship 2026 ·
+                  Made with HTML, CSS &amp; JS
+            </p>
+      </footer>
+
+      <script src="script.js"></script>
+
+</body>
+
+</html>
